@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+        }
+        header{
+            background-color:navy;
+            color:white;
+            padding:20px;
+
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+        .menu{
+            display:flex;
+            gap:20px;
+        }
+        .menu a{
+            color:white;
+            text-decoration:none;
+        }
+        .container{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:20px;
+            padding:20px;
+        }
+        .card{
+            background-color:lightblue;
+            padding:20px;
+            text-align:center;
+        }
+        .help{
+            position:fixed;
+            bottom:20px;
+            right:20px;
+            background-color:orange;
+            padding:15px;
+        }
+        /* .container{
+            display:grid;
+            grid-template-columns:1fr 2fr 4fr;
+            grid-template-rows:200px 350px;
+            row-gap:20px;
+            column-gap:10px;
+        }
+        div{
+            border:solid black;
+
+        } */
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>Student Dashboard</h1>
+        <nav class="menu">
+            <a href="#">HOME</a>
+            <a href="#">STUDENT</a>
+            <a href="#">CONTACT</a>
+        </nav>
+    </header>
+<main class="container">
+    <div class="card">
+        <h2>Student 1</h2>
+        <p>Name:Arun</p>
+    </div>
+    <div class="card">
+        <h2>Student 2</h2>
+        <p>Name:Meera</p>
+    </div>
+    <div class="card">
+        <h2>Student 3</h2>
+        <p>Name:Rahul</p>
+    </div>
+</main>
+<button class="help">HELP</button>
+    <!-- <div class="container">
+        <div>Item 1</div>
+        <div>Item 2</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 5</div>
+        <div>Item 6</div> -->
+</body>
+</html>
